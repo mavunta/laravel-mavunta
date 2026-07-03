@@ -1,28 +1,44 @@
 {
-  "name": "coinwaka/laravel-coinwaka",
-  "description": "Laravel integration for the Coinwaka Pay API.",
+  "name": "mavunta/laravel-mavunta",
+  "description": "Laravel integration for the Mavunta Pay API.",
   "type": "library",
-  "keywords": ["coinwaka", "laravel", "payments", "crypto", "mpesa"],
+  "keywords": [
+    "mavunta",
+    "laravel",
+    "payments",
+    "crypto",
+    "mpesa"
+  ],
   "license": "MIT",
   "require": {
     "php": ">=8.1",
     "illuminate/support": "^9.0|^10.0|^11.0",
-    "coinwaka/coinwaka-php": "^1.0"
+    "mavunta/mavunta-php": "^1.1"
   },
   "autoload": {
     "psr-4": {
-      "Coinwaka\\Laravel\\": "src/"
+      "Mavunta\\Laravel\\": "src/"
     }
   },
   "extra": {
     "laravel": {
       "providers": [
-        "Coinwaka\\Laravel\\CoinwakaServiceProvider"
+        "Mavunta\\Laravel\\MavuntaServiceProvider"
       ],
       "aliases": {
-        "Coinwaka": "Coinwaka\\Laravel\\Facades\\Coinwaka"
+        "Mavunta": "Mavunta\\Laravel\\Facades\\Mavunta"
       }
     }
   },
-  "minimum-stability": "stable"
+  "minimum-stability": "stable",
+  "homepage": "https://developers.mavunta.com",
+  "support": {
+    "docs": "https://developers.mavunta.com/docs",
+    "source": "https://github.com/mavunta/laravel-mavunta"
+  },
+  "authors": [
+    {
+      "name": "Chainwaka Technologies"
+    }
+  ]
 }

@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace Coinwaka\Laravel\Events;
+namespace Mavunta\Laravel\Events;
 
 /**
  * Dispatched after a webhook signature is verified. Listen for it and act on
  * `$event->type()` (for example `payment_intent.paid`). Deduplicate on the
  * event id, available via `$event->id()`.
  */
-class CoinwakaWebhookReceived
+class MavuntaWebhookReceived
 {
     /**
      * @param array<string,mixed> $event The full decoded event.
